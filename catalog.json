@@ -1,0 +1,6 @@
+{
+  "category": "utilities",
+  "short_description": "A rare French word a day with its English meaning, favourites and a little quiz.",
+  "description": "Bilingue shows an uncommon French word each day with its English meaning; it changes at midnight. The back display has the word with its accents, its kind and its definition in French. Two hundred words written for this app, some of them from Quebec French.\n\n- **Turn the wheel** to see the words of other days; **press the wheel** to come back to today's.\n- **Start** switches between French and English now.\n- **Hold Start** to keep a word in your favourites.\n- **Hold the wheel button** for a quiz: three English meanings, pick the right one with the wheel. Half the questions come from your favourites.\n\nWorks offline: the words are in the app.",
+  "changelog": "First release: 200 rare French words with English meanings, favourites and a quiz."
+}
